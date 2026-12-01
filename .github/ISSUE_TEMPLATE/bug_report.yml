@@ -1,0 +1,68 @@
+name: Bug 报告
+description: 报告软件缺陷。确认有效的 bug 可免费续期内测授权，请尽量写清复现步骤。
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: 软件版本
+      description: 在软件标题栏或「关于」里可以看到，例如 0.2.0
+      placeholder: "0.2.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: 操作系统
+      options:
+        - Windows
+        - macOS
+    validations:
+      required: true
+  - type: dropdown
+    id: module
+    attributes:
+      label: 出问题的功能模块
+      options:
+        - DBC Editor
+        - LDF Editor
+        - 2015+ 充电解析（GB/T 27930）
+        - CAN 总线分析器（CANExplorer）
+        - 授权与试用
+        - 其他 / 不确定
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 请按 1、2、3 写清操作顺序，越具体越容易定位
+      placeholder: |
+        1. 打开 …
+        2. 点击 …
+        3. 出现 …
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际现象
+      description: 发生了什么？如有报错，请把报错文字抄下来或截图
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望结果
+      description: 你期望它应该是什么样
+  - type: textarea
+    id: shots
+    attributes:
+      label: 截图
+      description: 把截图直接拖到这个输入框里即可上传，截图对定位问题帮助很大
+  - type: textarea
+    id: extra
+    attributes:
+      label: 补充信息
+      description: 如涉及具体文件（DBC/LDF 等），请说明文件来源与规模；不要上传涉及保密的整车数据库文件，可提供脱敏片段
