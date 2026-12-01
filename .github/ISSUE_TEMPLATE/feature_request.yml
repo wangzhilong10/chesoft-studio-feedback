@@ -1,0 +1,39 @@
+name: 新需求建议
+description: 提出新功能或改进建议。被采纳的需求会排入版本规划。
+title: "[需求] "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: module
+    attributes:
+      label: 涉及的功能模块
+      options:
+        - DBC Editor
+        - LDF Editor
+        - 2015+ 充电解析（GB/T 27930）
+        - CAN 总线分析器（CANExplorer）
+        - 授权与购买
+        - 全新模块
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 使用场景
+      description: 你在什么工作场景下会用到它？现在是怎么凑合解决的？
+      placeholder: 例如：给供应商对 DBC 版本时，现在只能靠肉眼比对两个文件…
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 期望的功能
+      description: 希望软件增加或改成什么样
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: 补充说明
+      description: 参考产品、截图、示例文件说明等（不要上传涉及保密的文件）
